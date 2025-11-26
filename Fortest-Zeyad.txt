@@ -1,0 +1,51 @@
+ElEkhlass: 
+
+
+Makki
+
+C:\Users\fanal\OneDrive\Desktop\c++\playlist-quran\elekhlas.wav
+
+--------------------------------------------------------------------------------------
+
+ELFaleq : 
+
+
+Makki
+
+C:\Users\fanal\OneDrive\Desktop\c++\playlist-quran\elfalaeq.wav
+
+---------------------------------------------------------------------------------------
+
+ElFateha : 
+
+
+Makki
+
+
+C:\Users\fanal\OneDrive\Desktop\c++\playlist-quran\elfateha.wav
+
+
+-------------------------------------------------------------------------------------
+
+ElNass:
+
+Makki
+
+C:\Users\fanal\OneDrive\Desktop\c++\playlist-quran\elnass.wav
+
+--------------------------------------------------------------------------------------
+
+
+ElFeal : 
+
+Makki
+
+C:\Users\fanal\OneDrive\Desktop\c++\playlist-quran\ElFeal.wav
+
+-------------------------------------------------------------------------------------
+
+ElEser : 
+
+Makki
+
+C:\Users\fanal\OneDrive\Desktop\c++\playlist-quran\ElEser.wav

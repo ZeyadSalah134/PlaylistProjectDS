@@ -1,0 +1,123 @@
+# depslib dependency file v1.0
+1733677289 source:e:\data structure\palylist quran\main.cpp
+	<iostream>
+	<string>
+	"surah.h"
+	"DLL.h"
+	"Playlist.h"
+	"All_Playlists.h"
+	<windows.h>
+	<mmsystem.h>
+	<conio.h>
+	<fstream>
+
+1733677118 source:e:\data structure\palylist quran\src\playlist.cpp
+	"Playlist.h"
+	"surah.h"
+	"windows.h"
+	<conio.h>
+
+1733335245 e:\data structure\palylist quran\include\playlist.h
+	<iostream>
+	<string>
+	<iomanip>
+	"surah.h"
+	"DLL.h"
+
+1733241208 e:\data structure\palylist quran\include\surah.h
+	<iostream>
+	<string>
+	<iomanip>
+
+1733241208 e:\data structure\palylist quran\include\dll.h
+	<iostream>
+
+1733241208 source:e:\data structure\palylist quran\src\surah.cpp
+	"surah.h"
+
+1733237632 source:e:\data structure\palylist quran\src\all_playlist.cpp
+	"All_Playlist.h"
+	"surah.h"
+	"DLL.h"
+	"Playlist.h"
+
+1733237608 e:\data structure\palylist quran\include\all_playlist.h
+	<iostream>
+	<string>
+	"surah.h"
+	"DLL.h"
+	"Playlist.h"
+	<iomanip>
+
+1733241353 source:e:\data structure\palylist quran\src\dll.cpp
+
+1733677039 source:e:\data structure\palylist quran\src\all_playlists.cpp
+	"All_Playlists.h"
+	"surah.h"
+	"DLL.h"
+	"Playlist.h"
+
+1733677039 e:\data structure\palylist quran\include\all_playlists.h
+	<iostream>
+	<string>
+	"surah.h"
+	"DLL.h"
+	"Playlist.h"
+	<iomanip>
+	<fstream>
+
+1763919408 source:c:\users\fanal\onedrive\desktop\c++\playlist-quran\main.cpp
+	<iostream>
+	<string>
+	"surah.h"
+	"DLL.h"
+	"Playlist.h"
+	"All_Playlists.h"
+	<windows.h>
+	<mmsystem.h>
+	<conio.h>
+	<fstream>
+
+1763531760 c:\users\fanal\onedrive\desktop\c++\playlist-quran\include\surah.h
+	<iostream>
+	<string>
+	<iomanip>
+
+1763531760 c:\users\fanal\onedrive\desktop\c++\playlist-quran\include\dll.h
+	<iostream>
+
+1763914688 c:\users\fanal\onedrive\desktop\c++\playlist-quran\include\playlist.h
+	<iostream>
+	<string>
+	<iomanip>
+	"surah.h"
+	"DLL.h"
+
+1763914766 c:\users\fanal\onedrive\desktop\c++\playlist-quran\include\all_playlists.h
+	<iostream>
+	<string>
+	"surah.h"
+	"DLL.h"
+	"Playlist.h"
+	<iomanip>
+	<fstream>
+
+1763918039 source:c:\users\fanal\onedrive\desktop\c++\playlist-quran\src\all_playlists.cpp
+	"All_Playlists.h"
+	"surah.h"
+	"DLL.h"
+	"Playlist.h"
+	<windows.h>
+
+1763531760 source:c:\users\fanal\onedrive\desktop\c++\playlist-quran\src\dll.cpp
+
+1763919408 source:c:\users\fanal\onedrive\desktop\c++\playlist-quran\src\playlist.cpp
+	"Playlist.h"
+	"surah.h"
+	"windows.h"
+	<conio.h>
+	<mmsystem.h>
+
+1763531760 source:c:\users\fanal\onedrive\desktop\c++\playlist-quran\src\surah.cpp
+	"surah.h"
+
